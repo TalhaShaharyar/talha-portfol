@@ -6,8 +6,8 @@
     "title": "Talha Shaharyar | Construction, BIM & AI",
     "description": "Civil engineer and Product Solutions Engineer with U.S. construction experience. Explore projects in BIM, estimating, project controls, and AI-enabled construction.",
     "eyebrow": "Civil engineer · Product solutions · Research",
-    "headline": "Construction insight.\nIntelligent systems.",
-    "intro": "I connect construction practice with digital systems. My work spans U.S. project delivery, estimating, BIM, and AI-enabled product solutions—with a research focus on making project knowledge useful for better decisions.",
+    "headline": "Talha Shaharyar",
+    "intro": "I am a civil engineer working in AI-enabled construction project management, with research interests in BIM and project information systems.",
     "portrait": "https://talhashaharyar.github.io/talha-portfol/assets/portrait.webp",
     "portraitAlt": "Portrait of Talha Shaharyar",
     "heroImage": "",
@@ -21,7 +21,7 @@
     "aboutLabel": "Background / 04",
     "featureLabel": "Featured academic project",
     "footerNote": "Let’s connect construction knowledge with what comes next.",
-    "heroLinkLabel": "Explore my projects",
+    "heroLinkLabel": "View research projects",
     "heroLinkUrl": "#work-projects",
     "journeyLabel": "Portfolio / 01",
     "showAllLabel": "Show all",
@@ -656,11 +656,11 @@
     "cookieYesId": ""
   },
   "theme": {
-    "paper": "#f5f6f3",
-    "ink": "#172d30",
-    "accent": "#23665f",
-    "warm": "#bf623f",
-    "header": "#172d30"
+    "paper": "#F5F3EE",
+    "ink": "#242A2D",
+    "accent": "#A64217",
+    "warm": "#A64217",
+    "header": "#242A2D"
   },
   "motion": {
     "enabled": true,
